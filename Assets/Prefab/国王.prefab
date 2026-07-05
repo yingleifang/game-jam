@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!1 &6444791648026656323
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 7
+  m_Component:
+  - component: {fileID: 8478081483791850745}
+  - component: {fileID: 607686620194763498}
+  - component: {fileID: 6916090893730784788}
+  - component: {fileID: 7173567875003351628}
+  m_Layer: 0
+  m_HasEditorInfo: 1
+  m_Name: "\u56FD\u738B"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8478081483791850745
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6444791648026656323}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 8.31, y: -1.25, z: 0}
+  m_LocalScale: {x: 0.45360833, y: 0.45360833, z: 0.45360833}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &607686620194763498
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6444791648026656323}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_virtualGeometry: 0
+  m_virtualGeometryShadow: 0
+  m_ShadingRate: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_Sprite: {fileID: 21300000, guid: 3df8e129bcb9729478ed61b610d474ec, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 10.9, y: 10.8}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!114 &6916090893730784788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6444791648026656323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2886ad8ecc94d2848a5cff93ff3cb6a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveSpeed: 2
+  walkFrameInterval: 0.1
+  Image1WalkLeft: {fileID: 21300000, guid: 3df8e129bcb9729478ed61b610d474ec, type: 3}
+  Image2WalkLeft: {fileID: 21300000, guid: c4a25a497e558764e97472546d24066b, type: 3}
+  Image1WalkRight: {fileID: 21300000, guid: 45ff43932f69c3d45931d971991d75aa, type: 3}
+  Image2WalkRight: {fileID: 21300000, guid: 0a2aae56c600fb44cb456bd0e9faa799, type: 3}
+  collider1: {fileID: 0}
+  collider2: {fileID: 0}
+  colliderText1: {fileID: 0}
+  colliderText2: {fileID: 0}
+  collider1Text: "\u9EC4\u660F\u91CC\u7684\u57CE\u5821\uFF0C\u683C\u5916\u5B81\u9759\u3002
+    \u5854\u5C16\u3001\u57CE\u5899\u3001\u65D7\u5E1C\uFF0C\u90FD\u50CF\u5F80\u5E38\u4E00\u6837\u3002
+    \u53EA\u8981\u6211\u8FD8\u5750\u5728\u738B\u5EA7\u4E0A\uFF0C\u6211\u6240\u5B88\u62A4\u7684\u4E00\u5207\uFF0C\u5C31\u4E0D\u4F1A\u5012\u4E0B\u3002"
+  collider2Text: "\u8D70\u5230\u5DE6\u4FA7\u5C3D\u5934\uFF0C\u81EA\u52A8\u5F39\u51FA\u56FD\u738B\u5BF9\u8BDD\u6846\u6587\u672C\uFF1A\u98CE\u91CC\u6709\u4E00\u7F15\u719F\u6089\u7684\u9999\u6C14\u3002
+    \u5F88\u665A\u4E86\uFF0C\u660E\u5929\u8FD8\u8981\u5904\u7406\u516C\u52A1\uFF0C\u56DE\u53BB\u5427\u3002"
+  colliderTextColor: {r: 1, g: 1, b: 1, a: 1}
+  colliderTextFontSize: 48
+  colliderTextCharacterSize: 0.2
+  colliderTextSortingOrder: 10
+  colliderTextFadeDuration: 0.25
+  collider2TransitionDelay: 4
+  blackScreenImage: {fileID: 0}
+  fadeToBlackDuration: 1
+  holdOnBlackSeconds: 2
+  nextSceneName: "\u7ED3\u7B97"
+--- !u!65 &7173567875003351628
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6444791648026656323}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3.17713, y: 4.196212, z: 1}
+  m_Center: {x: -2.802476, y: -2.895119, z: 0}

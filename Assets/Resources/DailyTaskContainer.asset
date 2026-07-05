@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c8e854fb863db94aa4b50e48526f3e4, type: 3}
+  m_Name: DailyTaskContainer
+  m_EditorClassIdentifier: 
+  days:
+  - dayNumber: 1
+    tasks:
+    - description: "\u524D\u65E5\u5DF2\u4ECE\u5357\u5883\u8C03\u9063 3,000 \u4EBA\u8865\u8DB3\u5317\u5883\u9A7B\u519B\u3002\u4ECA\u65E5\u4E09\u5EA7\u70FD\u5854\u518D\u5EA6\u544A\u6025\uFF0C\u6BCF\u5EA7\u9700\u589E\u63F4
+        300 \u4EBA\uFF0C\u524D\u519B\u4EC5\u53EF\u518D\u8C03 500 \u4EBA\uFF0C\u8FD8\u9700\u8865\u8DB3\u591A\u5C11\u4EBA\uFF1F"
+      correctOption: 3,000
+      wrongOptionA: 1,000
+      wrongOptionB: 2,000
+      wrongOptionDialogue: "\u4E0D\uFF0C\u4E0D\u5BF9\u3002\u8FD9\u53EF\u662F\u5927\u4E8B\uFF0C\u6211\u8981\u66F4\u4ED4\u7EC6\u4E00\u4E9B\u624D\u884C\u3002"
+    - description: "\u4ECA\u65E5\u6709 30 \u540D\u536B\u5175\u5B8C\u6210\u6BBF\u524D\u503C\u5B88\u3002\u82E5\u6BCF
+        10 \u4EBA\u8D4F\u8D50 1 \u679A\u94F6\u7AE0\uFF0C\u5171\u9700\u51E0\u679A\u94F6\u7AE0\uFF1F"
+      correctOption: "3 \u679A"
+      wrongOptionA: "2 \u679A"
+      wrongOptionB: "5 \u679A"
+      wrongOptionDialogue: "\u82E5\u8FDE\u8FD9\u4E2A\u90FD\u7B97\u9519\uFF0C\u4E0B\u9762\u7684\u4EBA\u4F1A\u65E0\u6240\u9002\u4ECE\u3002"
+    - description: "\u6587\u4E66\u4E2D\u8BB0\u8F7D\uFF0C\u5C06\u519B\u6614\u65E5\u8FDC\u884C\u524D\uFF0C\u738B\u5EAD\u66FE\u4E3A\u4ED6\u5907\u4E0B
+        3 \u6876\u7EA2\u9152\u3002\u968F\u884C\u9A91\u58EB\u6BCF 5 \u4EBA\u5171\u7528
+        1 \u6876\uFF0C\u82E5\u968F\u884C\u9A91\u58EB\u6709 10 \u4EBA\uFF0C\u8FD8\u9700\u989D\u5916\u51C6\u5907\u51E0\u6876\uFF1F"
+      correctOption: "2 \u6876"
+      wrongOptionA: "1 \u6876"
+      wrongOptionB: "3 \u6876"
+      wrongOptionDialogue: "\u82E5\u8FDE\u8FD9\u4E2A\u90FD\u7B97\u9519\uFF0C\u4E0B\u9762\u7684\u4EBA\u4F1A\u65E0\u6240\u9002\u4ECE\u3002"
+    - description: "\u57CE\u4E2D\u7EC7\u5DE5\u732E\u4E0A\u7D2B\u7ED2\u5E03\uFF0C\u9762\u5305\u5E08\u732E\u4E0A\u767D\u9762\u5305\uFF0C\u82B1\u5320\u732E\u4E0A\u8FF7\u8FED\u9999\u3002\u965B\u4E0B\u5E94\u5982\u4F55\u56DE\u5E94\uFF1F"
+      correctOption: "\u6536\u4E0B\uFF0C\u5206\u8D60\u5EF7\u81E3\uFF0C\u5E76\u547D\u4EBA\u56DE\u793C"
+      wrongOptionA: "\u6536\u4E0B"
+      wrongOptionB: "\u6536\u4E0B\uFF0C\u5E76\u547D\u4EBA\u56DE\u793C"
+      wrongOptionDialogue: "\u2026\u2026"
+    - description: "\u6B63\u6BBF\u4E3A\u5B88\u591C\u4EEA\u5F0F\u70B9\u8D77 7 \u6839\u767D\u70DB\uFF0C\u7B2C\u4E00\u591C\u7ED3\u675F\u540E\uFF0C\u5E94\u5439\u706D\u51E0\u6839\uFF1F"
+      correctOption: "1 \u6839"
+      wrongOptionA: "3 \u6839"
+      wrongOptionB: "7 \u6839"
+      wrongOptionDialogue: "\u82E5\u8FDE\u8FD9\u4E2A\u90FD\u7B97\u9519\uFF0C\u4E0B\u9762\u7684\u4EBA\u4F1A\u65E0\u6240\u9002\u4ECE\u3002"
+  - dayNumber: 2
+    tasks:
+    - description: "\u57CE\u4E2D 300 \u6237\u5546\u6237\uFF0C\u6BCF 100 \u6237\u9700\u7F34\u7EB3
+        1 \u7BB1\u7A0E\u7CAE\u3002\u672C\u65E5\u5E94\u6536\u51E0\u7BB1\uFF1F"
+      correctOption: "3 \u7BB1"
+      wrongOptionA: "2 \u7BB1"
+      wrongOptionB: "4 \u7BB1"
+      wrongOptionDialogue: "\u4E0D\uFF0C\u4E0D\u5BF9\u3002\u8FD9\u53EF\u662F\u5927\u4E8B\uFF0C\u6211\u8981\u66F4\u4ED4\u7EC6\u4E00\u4E9B\u624D\u884C\u3002"
+    - description: "\u897F\u57CE\u95E8\u9700\u66F4\u6362 6 \u5757\u95E8\u677F\uFF0C\u4E1C\u57CE\u95E8\u9700\u66F4\u6362
+        4 \u5757\u3002\u5DE5\u5320\u4ECA\u65E5\u53EA\u80FD\u4FEE\u597D 8 \u5757\uFF0C\u8FD8\u7F3A\u51E0\u5757\uFF1F"
+      correctOption: "2 \u5757"
+      wrongOptionA: "1 \u5757"
+      wrongOptionB: "4 \u5757"
+      wrongOptionDialogue: "\u82E5\u8FDE\u8FD9\u4E2A\u90FD\u7B97\u9519\uFF0C\u4E0B\u9762\u7684\u4EBA\u4F1A\u65E0\u6240\u9002\u4ECE\u3002"
+    - description: "\u738B\u540E\u6700\u559C\u6B22\u54EA\u4E00\u79CD\u82B1\uFF0C\u90A3\u82B1\u4E5F\u662F\u4F60\u66FE\u4EB2\u624B\u6D47\u704C\uFF1F"
+      correctOption: "\u8FF7\u8FED\u9999"
+      wrongOptionA: "\u6708\u6842"
+      wrongOptionB: "\u767D\u767E\u5408"
+      wrongOptionDialogue: "\u53EF\u662F\u771F\u7684\u662F\u8FD9\u6837\u5417\uFF1F\u6211\u600E\u4E48\u8BB0\u5F97\u2026\u2026"
+    - description: "\u82B1\u5320\u4ECA\u65E5\u9001\u6765 6 \u675F\u8FF7\u8FED\u9999\uFF0C\u5176\u4E2D
+        2 \u675F\u9001\u5F80\u738B\u540E\u5367\u5BA4\uFF0C\u4F59\u4E0B\u51E0\u675F\u53EF\u7F6E\u4E8E\u5723\u5802\uFF1F"
+      correctOption: "4 \u675F"
+      wrongOptionA: "2 \u675F"
+      wrongOptionB: "3 \u675F"
+      wrongOptionDialogue: "\u4E0D\uFF0C\u4E0D\u5BF9\u3002\u8FD9\u53EF\u662F\u5927\u4E8B\uFF0C\u6211\u8981\u66F4\u4ED4\u7EC6\u4E00\u4E9B\u624D\u884C\u3002"
+    - description: "\u7B2C\u4E00\u591C\u70DB\u706B\u7184\u706D\u540E\uFF0C\u949F\u58F0\u81EA\u5723\u5802\u4F20\u6765\u3002\u65E7\u4FD7\u8BA4\u4E3A\uFF0C\u949F\u58F0\u4F1A\u4E3A\u8C01\u6307\u8DEF\uFF1F"
+      correctOption: "\u8FDC\u884C\u7684\u7075\u9B42"
+      wrongOptionA: "\u5DE1\u591C\u7684\u58EB\u5175"
+      wrongOptionB: "\u8FDF\u5230\u7684\u5EF7\u81E3"
+      wrongOptionDialogue: "\u2026\u2026"
+  - dayNumber: 3
+    tasks:
+    - description: "\u524D\u65E5\u5DF2\u4ECE\u5357\u5883\u8C03\u9063 3,000 \u4EBA\u8865\u8DB3\u5317\u5883\u9A7B\u519B\u3002\u4ECA\u65E5\u4E09\u5EA7\u70FD\u5854\u518D\u5EA6\u544A\u6025\uFF0C\u6BCF\u5EA7\u9700\u589E\u63F4
+        300 \u4EBA\uFF0C\u524D\u519B\u4EC5\u53EF\u518D\u8C03 500 \u4EBA\uFF0C\u8FD8\u9700\u8865\u8DB3\u591A\u5C11\u4EBA\uFF1F"
+      correctOption: "400 \u4EBA"
+      wrongOptionA: "300 \u4EBA"
+      wrongOptionB: "500 \u4EBA"
+      wrongOptionDialogue: "\u4E0D\uFF0C\u4E0D\u5BF9\u3002\u8FD9\u53EF\u662F\u5927\u4E8B\uFF0C\u6211\u8981\u66F4\u4ED4\u7EC6\u4E00\u4E9B\u624D\u884C\u3002"
+    - description: "\u738B\u90FD\u7CAE\u4ED3\u5B58\u7CAE 8,000 \u888B\uFF0C\u6BCF\u65E5\u9700\u5206\u53D1
+        2,000 \u888B\uFF0C\u53EF\u652F\u6491\u51E0\u65E5\uFF1F"
+      correctOption: "4 \u65E5"
+      wrongOptionA: "2 \u65E5"
+      wrongOptionB: "8 \u65E5"
+      wrongOptionDialogue: "\u82E5\u8FDE\u8FD9\u4E2A\u90FD\u7B97\u9519\uFF0C\u4E0B\u9762\u7684\u4EBA\u4F1A\u65E0\u6240\u9002\u4ECE\u3002"
+    - description: "\u738B\u540E\u6700\u559C\u6B22\u7684\u4E50\u5668\u662F\u4EC0\u4E48\uFF1F"
+      correctOption: "\u7AD6\u7434"
+      wrongOptionA: "\u6218\u9F13"
+      wrongOptionB: "\u53F7\u89D2"
+      wrongOptionDialogue: "\u53EF\u662F\u771F\u7684\u662F\u8FD9\u6837\u5417\uFF1F\u6211\u600E\u4E48\u8BB0\u5F97\u2026\u2026"
+    - description: "\u6628\u65E5\u82B1\u56ED\u91CC\uFF0C\u90A3\u53EA\u5B54\u96C0\u7684\u773C\u775B\u662F\u4EC0\u4E48\u989C\u8272\uFF1F"
+      correctOption: "\u68D5\u8272"
+      wrongOptionA: "\u9EC4\u8272"
+      wrongOptionB: "\u7EA2\u8272"
+      wrongOptionDialogue: "\u68D5\u8272"
+    - description: "\u738B\u56FD\u65E7\u4FD7\u4E2D\uFF0C\u6301\u6756\u7684\u4FE1\u4F7F\u4F1A\u5728\u7B2C\u4E09\u591C\u51FA\u73B0\uFF0C\u4E3A\u5C0A\u8363\u7684\u8FDC\u884C\u8005\u6307\u660E\u53BB\u5904\u3002\u4ED6\u4F1A\u5C06\u8FDC\u884C\u8005\u5E26\u5F80\u54EA\u91CC\uFF1F"
+      correctOption: "\u6CB3\u8FB9\u7684\u6E21\u53E3"
+      wrongOptionA: "\u6C38\u660E\u7684\u738B\u5EA7"
+      wrongOptionB: "\u5317\u5883\u7684\u70FD\u5854"
+      wrongOptionDialogue: "\u2026\u2026"
+  - dayNumber: 4
+    tasks:
+    - description: "\u5317\u5883\u9001\u56DE 90 \u540D\u4F24\u5175\uFF0C\u6BCF 30
+        \u4EBA\u9700\u914D\u7ED9 1 \u7BB1\u8349\u836F\u3002\u533B\u820D\u4ECA\u65E5\u5171\u9700\u51E0\u7BB1\u8349\u836F\uFF1F"
+      correctOption: "3 \u7BB1"
+      wrongOptionA: "2 \u7BB1"
+      wrongOptionB: "4 \u7BB1"
+      wrongOptionDialogue: "\u82E5\u8FDE\u8FD9\u4E2A\u90FD\u7B97\u9519\uFF0C\u4E0B\u9762\u7684\u4EBA\u4F1A\u65E0\u6240\u9002\u4ECE\u3002"
+    - description: "\u5B88\u591C\u524D\uFF0C\u5723\u5802\u9700\u5728\u796D\u575B\u65C1\u653E\u7F6E
+        5 \u675F\u8FF7\u8FED\u9999\u3002\u82B1\u56ED\u4ECA\u65E5\u53EA\u91C7\u5F97
+        2 \u675F\uFF0C\u8FD8\u7F3A\u51E0\u675F\uFF1F"
+      correctOption: "3 \u675F"
+      wrongOptionA: "2 \u675F"
+      wrongOptionB: "5 \u675F"
+      wrongOptionDialogue: "\u4E0D\uFF0C\u4E0D\u5BF9\u3002\u8FD9\u53EF\u662F\u5927\u4E8B\uFF0C\u6211\u8981\u66F4\u4ED4\u7EC6\u4E00\u4E9B\u624D\u884C\u3002"
+    - description: "\u6628\u591C\u82B1\u56ED\u544A\u793A\u724C\u4E0A\uFF0C\u8981\u6C42\u4E09\u65E5\u540E\u590D\u6838\u7684\u662F\u4EC0\u4E48\uFF1F"
+      correctOption: "\u5E02\u96C6\u7A0E\u7C4D"
+      wrongOptionA: "\u738B\u5BA4\u4E50\u8C31"
+      wrongOptionB: "\u5317\u5883\u519B\u65D7"
+      wrongOptionDialogue: "\u53EF\u662F\u771F\u7684\u662F\u8FD9\u6837\u5417\uFF1F\u6211\u600E\u4E48\u8BB0\u5F97\u2026\u2026"
+    - description: "\u5723\u5802\u7684\u5A5A\u4EEA\u7C3F\u4E2D\u8BB0\u8F7D\uFF0C\u738B\u90FD\u7684\u82B1\u56ED\u4E2D\u66FE\u4E3A\u4E00\u573A\u5A5A\u793C\u5F7B\u591C\u71C3\u706F\uFF0C\u4EBA\u4EEC\u5728\u55B7\u6CC9\u65C1\u8F7D\u6B4C\u8F7D\u821E\u3002\u90A3\u573A\u5A5A\u793C\u5C5E\u4E8E\uFF1F\n"
+      correctOption: "\u56FD\u738B\u4E0E\u738B\u540E"
+      wrongOptionA: "\u5317\u5883\u5C06\u519B\u4E0E\u5973\u4F2F\u7235"
+      wrongOptionB: "\u884C\u4F1A\u957F\u4E0E\u7A0E\u52A1\u5B98"
+      wrongOptionDialogue: "\u53EF\u662F\u771F\u7684\u662F\u8FD9\u6837\u5417\uFF1F\u6211\u600E\u4E48\u8BB0\u5F97\u2026\u2026"
+    - description: "\u5B88\u591C\u7684\u7B2C\u56DB\u591C\uFF0C\u5723\u5802\u4F1A\u7184\u53BB\u534A\u6570\u70DB\u706B\u3002\u65E7\u4FD7\u8BA4\u4E3A\uFF0C\u6B64\u65F6\u4E0D\u53EF\u518D\u547C\u5524\u8FDC\u884C\u8005\u7684\u540D\u5B57\uFF0C\u56E0\u4E3A\u2014\u2014"
+      correctOption: "\u4ED6\u4F1A\u56E0\u6B64\u56DE\u5934"
+      wrongOptionA: "\u4ED6\u4F1A\u5FD8\u8BB0\u8363\u8A89"
+      wrongOptionB: "\u4ED6\u4F1A\u5931\u53BB\u9A6C\u5339"
+      wrongOptionDialogue: "\u2026\u2026"
+  - dayNumber: 5
+    tasks:
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+  - dayNumber: 6
+    tasks:
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+  - dayNumber: 7
+    tasks:
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 
+    - description: 
+      correctOption: 
+      wrongOptionA: 
+      wrongOptionB: 
+      wrongOptionDialogue: 

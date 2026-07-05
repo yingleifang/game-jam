@@ -1,0 +1,43 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+
+# Unity generated files
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash reports and profiling output
+/sysinfo.txt
+*.stackdump
+
+# IDE/editor
+.vs/
+.vscode/
+.idea/
+
+# Tool caches
+.codely-cli/
+.agents/
+.com-unity-codely.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Accidentally created nested repository directory.
+/game jam/

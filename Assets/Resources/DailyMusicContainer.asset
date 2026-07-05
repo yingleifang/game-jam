@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e10708ad21afa3b4cb83885ac7fce79a, type: 3}
+  m_Name: DailyMusicContainer
+  m_EditorClassIdentifier: 
+  days:
+  - dayNumber: 1
+    audio1: {fileID: 8300000, guid: c9f94b6e957768249a7021fb3b559924, type: 3}
+    audio2: {fileID: 8300000, guid: 3efeef0518d633b42826bdd87237e6d1, type: 3}
+    audio3: {fileID: 8300000, guid: 57a9fdfd719ecf4418036acb809fb361, type: 3}
+    audio1Answer: 050000000200000005000000
+    audio2Answer: 020000000500000002000000
+  - dayNumber: 2
+    audio1: {fileID: 8300000, guid: eabfc1ee62fb4ff4b85d4b61944158b2, type: 3}
+    audio2: {fileID: 8300000, guid: 5b69fe2200e262145b20f443df50a128, type: 3}
+    audio3: {fileID: 8300000, guid: 38ef815abc30ce4438ce4394d36e17a2, type: 3}
+    audio1Answer: 010000000200000005000000
+    audio2Answer: 060000000500000002000000
+  - dayNumber: 3
+    audio1: {fileID: 0}
+    audio2: {fileID: 0}
+    audio3: {fileID: 0}
+    audio1Answer: 000000000000000000000000
+    audio2Answer: 000000000000000000000000
+  - dayNumber: 4
+    audio1: {fileID: 0}
+    audio2: {fileID: 0}
+    audio3: {fileID: 0}
+    audio1Answer: 000000000000000000000000
+    audio2Answer: 000000000000000000000000
+  - dayNumber: 5
+    audio1: {fileID: 0}
+    audio2: {fileID: 0}
+    audio3: {fileID: 0}
+    audio1Answer: 000000000000000000000000
+    audio2Answer: 000000000000000000000000
+  - dayNumber: 6
+    audio1: {fileID: 0}
+    audio2: {fileID: 0}
+    audio3: {fileID: 0}
+    audio1Answer: 000000000000000000000000
+    audio2Answer: 000000000000000000000000
+  - dayNumber: 7
+    audio1: {fileID: 0}
+    audio2: {fileID: 0}
+    audio3: {fileID: 0}
+    audio1Answer: 000000000000000000000000
+    audio2Answer: 000000000000000000000000
